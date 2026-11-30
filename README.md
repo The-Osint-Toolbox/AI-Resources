@@ -150,6 +150,8 @@
    <p>The free, Open Source alternative to OpenAI, Claude and others. Self-hosted and local-first.</p>  
   <li><a href="https://isthisaigenerated.app/site/">isthisaigenerated.app</a></li>
    <p>Free warning-signal checker for AI-generated images, sampled video, text and documents (PDF, DOCX, HTML, TXT, Markdown) in NL/EN/ID. Publishes measured accuracy slices and false-positive limits, requires no account, and states that every result is triage for human review rather than proof of origin. Self-submission, disclosed in this PR.</p>
+  <li><a href="https://github.com/off-grid-ai/OGAD">Off Grid AI Desktop</a></li>
+   <p>Open-source desktop app for macOS, Windows and Linux that runs AI models on your own machine: chat, image generation, document search and speech-to-text, with no account; prompts, files and models stay on the device. Self-submission, disclosed in this PR.</p>
 </ul>
 </div>
  <table>
