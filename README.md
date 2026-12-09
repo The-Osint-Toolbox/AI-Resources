@@ -64,6 +64,8 @@
   <p>AI Reverse Image Search</p>
 <li><a href="https://huggingface.co/NemesisAlm">NemesisAlm</a></li>
  <p>StreetClip Model used for classification - 92 countries supported</p>
+<li><a href="https://oceanir.ai/">Oceanir</a></li>
+ <p>Oceanir estimates where a photo was taken using AI, from the signs, buildings, roads and terrain it shows.</p>
 <li><a href="https://picarta.ai/">Picarta</a></li>
  <p>Picarta will predict where a photo has been taken in the world using Artificial Intelligence.</p> 
 </ul>    
