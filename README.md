@@ -144,6 +144,8 @@
    <p>AI Research Pilot. Advanced search tool for investigators, reporters, and researchers conducting in-depth analysis.</p>  
   <li><a href="https://www.nomic.ai/gpt4all">GPT4All</a></lI> 
    <p>Private and Local AI Chatbot.</p>
+  <li><a href="https://healthvietnam.com/en">Health Vietnam</a></li>
+   <p>Free Zero-PHI clinical and public health intelligence toolset: 134,700+ Vietnam medical and BHYT facilities, 60 browser-private calculators, 52 evidence-based quizzes, and a zero-auth Remote MCP server (<a href="https://healthvietnam.com/mcp">healthvietnam.com/mcp</a>, 12 read-only tools) documented at <a href="https://github.com/healthvietnam/healthvietnam.com">healthvietnam/healthvietnam.com</a>. Educational reference only; self-submission, disclosed in this PR.</p>
   <li><a href="https://huggingface.co/">Hugging Faces</a></li>
    <p>The platform where the machine learning community collaborates on models, datasets, and applications.</p>
   <li><a href="https://github.com/mudler/LocalAI">Local AI</a></li> 
